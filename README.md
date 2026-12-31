@@ -46,7 +46,7 @@
 </pre>
 
 <p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
+  <img src="./divider.svg" width="100%" height="3" alt="" />
 </p>
 
 <p align="center">
