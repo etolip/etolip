@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/etolip/etolip/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"?v=2 />
+  <img src="https://raw.githubusercontent.com/etolip/etolip/output/github-contribution-grid-snake-dark.svg?v=2" alt="Contribution Snake" />
 </p>
 
 <p align="center">
